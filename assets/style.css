@@ -1,0 +1,14 @@
+*{
+  font-family: "Archivo Black", sans-serif;
+}
+#título {
+    color: rgb(37, 169, 37);
+}
+
+.subtítulo {
+    color: rgb(0, 0, 0);
+}
+.container {
+    display: flex;
+    width: 20px;
+}
