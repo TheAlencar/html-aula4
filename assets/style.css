@@ -2,7 +2,7 @@
   font-family: "Archivo Black", sans-serif;
 }
 #título {
-    color: rgb(37, 169, 37);
+    color: rgb(36, 133, 36);
 }
 
 .subtítulo {
@@ -10,5 +10,5 @@
 }
 .container {
     display: flex;
-    width: 20px;
+    width: 10px;
 }
